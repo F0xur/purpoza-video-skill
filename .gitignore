@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+.venv/
+skills/purpoza-video/assets/sfx/*
+skills/purpoza-video/assets/musique/*
+!skills/purpoza-video/assets/sfx/.gitkeep
+!skills/purpoza-video/assets/musique/.gitkeep
+*.mp4
+*.mov
+*.wav
+*.zip
+screens/
